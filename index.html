@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>أكاديمية مستر السمان لتعليم الرياضيات</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <header class="hero">
+
+        <div class="overlay">
+
+            <div class="logo">
+                <img src="images/logo.svg" alt="Logo">
+            </div>
+
+            <h1>أكاديمية مستر السمان</h1>
+
+            <h3>لتعليم الرياضيات</h3>
+
+            <p>
+                من الصف الأول الابتدائي حتى الصف الثالث الثانوي
+            </p>
+
+            <img src="images/banner.png"
+                class="banner"
+                alt="Banner">
+
+        </div>
+
+    </header>
+
+    <!-- البحث -->
+    <section class="search-box">
+
+        <h2>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            ابحث عن النتيجة
+
+        </h2>
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="اكتب اسم الطالب أو الكود"
+            autocomplete="off">
+
+        <button id="searchBtn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            عرض النتيجة
+
+        </button>
+
+        <p class="search-note">
+
+            يمكنك البحث باستخدام اسم الطالب أو الكود.
+
+        </p>
+
+    </section>
+
+    <!-- النتيجة -->
+    <section id="resultSection">
+
+        <div class="empty">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            <h3>
+
+                أهلاً بك
+
+            </h3>
+
+            <p>
+
+                اكتب اسم الطالب أو الكود ثم اضغط على "عرض النتيجة".
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- الإحصائيات -->
+    <section class="stats">
+
+        <div class="card">
+
+            <h3>عدد الطلاب</h3>
+
+            <span id="studentsCount">
+
+                0
+
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>أعلى درجة</h3>
+
+            <span id="highestDegree">
+
+                0%
+
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>نسبة النجاح</h3>
+
+            <span id="successRate">
+
+                0%
+
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>آخر تحديث</h3>
+
+            <span id="lastUpdate">
+
+                --
+
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+
+        <p>
+
+            © جميع الحقوق محفوظة
+
+            <br>
+
+            أكاديمية مستر السمان لتعليم الرياضيات
+
+        </p>
+
+        <a
+            href="https://wa.me/201158543510"
+            target="_blank"
+            class="whatsapp">
+
+            <i class="fab fa-whatsapp"></i>
+
+            تواصل عبر واتساب
+
+        </a>
+
+    </footer>
+
+    <!-- html2canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- البيانات -->
+    <script src="students.js"></script>
+
+    <!-- الجافاسكربت -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
