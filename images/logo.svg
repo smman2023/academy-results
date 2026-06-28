@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f7d96d"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="110" cy="110" r="100"
+          fill="#071d49"
+          stroke="url(#g)"
+          stroke-width="8"/>
+
+  <text x="110"
+        y="92"
+        text-anchor="middle"
+        font-size="60">🎓</text>
+
+  <text x="110"
+        y="145"
+        text-anchor="middle"
+        fill="url(#g)"
+        font-size="20"
+        font-family="Cairo">
+        Mr Elsamman
+  </text>
+
+</svg>
